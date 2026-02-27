@@ -1,0 +1,2538 @@
+
+<!doctype html>
+<html lang="ko" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="코드를 실행하는 것이 아니라 데이터 과학자처럼 생각하는 과정을 경험하도록 이끄는 실습 중심 교사 지도서로, 발문 설계와 4C 역량(비판적 사고·창의성·소통·협업) 강화를 핵심으로 한다.">
+      
+      
+        <meta name="author" content="Created with EduFlow">
+      
+      
+      
+        <link rel="prev" href="../chapter17/">
+      
+      
+        <link rel="next" href="../chapter19/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.3">
+    
+    
+      
+        <title>[25~26차시] 프로젝트 발표와 동료 평가 - 데이터과학과 머신러닝 교사 지도서</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+KR:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans KR";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#2526" class="md-skip">
+          콘텐츠로 이동
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="상단/헤더">
+    <a href=".." title="데이터과학과 머신러닝 교사 지도서" class="md-header__button md-logo" aria-label="데이터과학과 머신러닝 교사 지도서" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            데이터과학과 머신러닝 교사 지도서
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              [25~26차시] 프로젝트 발표와 동료 평가
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="다크 모드로 전환"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="다크 모드로 전환" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="라이트 모드로 전환"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="라이트 모드로 전환" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="검색" placeholder="검색" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="검색">
+        
+        <button type="reset" class="md-search__icon md-icon" title="지우기" aria-label="지우기" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            검색 초기화
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="탭" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 0 - [1권] Part 0. 지도서 활용 가이드
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter04/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 1 - [1권] Part 1. 출발선 맞추기 — 진단과 파이썬 기초 보완
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter07/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 2 - [1권] Part 2. 지도학습 — 분류(Classification)
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter10/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 3 - [1권] Part 3. 지도학습 — 회귀(Regression)
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter12/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 4 - [2권] Part 4. 비지도학습 — 군집(Clustering)과 데이터 탐색
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter14/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 5 - [2권] Part 5. 실전 통합 실습 — 데이터과학 프로세스 완주
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../chapter16/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 6 - [2권] Part 6. 개인 프로젝트 — 나만의 데이터 분석 포트폴리오
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter19/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 7 - [2권] 부록
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="데이터과학과 머신러닝 교사 지도서" class="md-nav__button md-logo" aria-label="데이터과학과 머신러닝 교사 지도서" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    데이터과학과 머신러닝 교사 지도서
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 0 - [1권] Part 0. 지도서 활용 가이드
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 0 - [1권] Part 0. 지도서 활용 가이드
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    지도서의 구성과 활용법
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4C 역량 프레임워크와 수업 설계 원칙
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    평가 체계와 포트폴리오 가이드
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 1 - [1권] Part 1. 출발선 맞추기 — 진단과 파이썬 기초 보완
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 1 - [1권] Part 1. 출발선 맞추기 — 진단과 파이썬 기초 보완
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [1차시] 파이썬 진단평가와 학습 로드맵 안내
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [2차시] 머신러닝을 위한 Python 기초 (1) — 데이터 다루기의 기본
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [3차시] 머신러닝을 위한 Python 기초 (2) — 시각화와 전처리 첫걸음
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 2 - [1권] Part 2. 지도학습 — 분류(Classification)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 2 - [1권] Part 2. 지도학습 — 분류(Classification)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [4~5차시] 머신러닝이란? — 붓꽃 분류로 첫 모델 만들기 (KNN)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [6~7차시] 타이타닉 생존 예측 — 로지스틱 회귀와 혼동행렬 읽기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [8~9차시] 랜덤포레스트로 분류 성능 높이기 — 앙상블과 피처 중요도
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 3 - [1권] Part 3. 지도학습 — 회귀(Regression)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 3 - [1권] Part 3. 지도학습 — 회귀(Regression)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [10~11차시] 집값 예측 — 선형회귀의 원리와 평가지표
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [12~13차시] 과적합과 모델 개선 — 교차검증과 하이퍼파라미터 튜닝
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 4 - [2권] Part 4. 비지도학습 — 군집(Clustering)과 데이터 탐색
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 4 - [2권] Part 4. 비지도학습 — 군집(Clustering)과 데이터 탐색
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [14~15차시] 고객 세분화 — K-Means 군집화와 엘보우 기법
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter13/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [보충] 다양한 군집 알고리즘 비교와 차원축소 맛보기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 5 - [2권] Part 5. 실전 통합 실습 — 데이터과학 프로세스 완주
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 5 - [2권] Part 5. 실전 통합 실습 — 데이터과학 프로세스 완주
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter14/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [16~17차시] 통합 실습 — 캐글 데이터로 전체 파이프라인 도전
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [18차시] 데이터 윤리와 AI의 사회적 책임
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 6 - [2권] Part 6. 개인 프로젝트 — 나만의 데이터 분석 포트폴리오
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 6 - [2권] Part 6. 개인 프로젝트 — 나만의 데이터 분석 포트폴리오
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [19~20차시] 프로젝트 기획 — 주제 선정과 데이터 확보
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter17/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [21~24차시] 프로젝트 수행 — 분석, 모델링, 해석
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [25~26차시] 프로젝트 발표와 동료 평가
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [25~26차시] 프로젝트 발표와 동료 평가
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장에서 배우는 것
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💡 왜 이걸 배우나요?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 1: 발표 구조화 — 데이터 스토리텔링 프레임
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-wwwebi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 2: 건설적 피드백 — WWW/EBI 프레임
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 3: 피드백 반영과 포트폴리오 수정
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 4: 학습 여정 회고 — 메타인지 성찰
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 차시 개요 (25차시 — 프로젝트 발표 &amp; 동료 평가)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#25-2-100" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 수업 흐름 — 25차시 (2시간, 100분 기준)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🎯 수업 흐름 — 25차시 (2시간, 100분 기준)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1️⃣ 도입 (10분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-1-60" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2️⃣ 전개 — 활동 1: 프로젝트 발표 (60분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-2-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2️⃣ 전개 — 활동 2: 전체 토론 "우리 반 프로젝트의 공통 발견" (15분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3️⃣ 정리 (15분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 차시 개요 (26차시 — 피드백 반영 &amp; 학습 회고)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#26-2-100" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 수업 흐름 — 26차시 (2시간, 100분 기준)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🎯 수업 흐름 — 26차시 (2시간, 100분 기준)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-10_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1️⃣ 도입 (10분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-1-40" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2️⃣ 전개 — 활동 1: 피드백 반영 및 포트폴리오 수정 (40분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-2-35" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2️⃣ 전개 — 활동 2: 학습 여정 회고문 작성 (35분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-15_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3️⃣ 정리 (15분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 7 - [2권] 부록
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 7 - [2권] 부록
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter19/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    부록 A. 파이썬 진단평가 문항 및 채점 기준
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter20/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    부록 B. 차시별 활동지 및 Colab 노트북 템플릿 목록
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter21/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    부록 C. 평가 루브릭 모음 (형성평가·포트폴리오·동료평가)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter22/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    부록 D. 추천 데이터셋 및 참고 자료 안내
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장에서 배우는 것
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💡 왜 이걸 배우나요?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 1: 발표 구조화 — 데이터 스토리텔링 프레임
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-wwwebi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 2: 건설적 피드백 — WWW/EBI 프레임
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 3: 피드백 반영과 포트폴리오 수정
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 4: 학습 여정 회고 — 메타인지 성찰
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 차시 개요 (25차시 — 프로젝트 발표 &amp; 동료 평가)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#25-2-100" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 수업 흐름 — 25차시 (2시간, 100분 기준)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🎯 수업 흐름 — 25차시 (2시간, 100분 기준)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1️⃣ 도입 (10분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-1-60" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2️⃣ 전개 — 활동 1: 프로젝트 발표 (60분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-2-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2️⃣ 전개 — 활동 2: 전체 토론 "우리 반 프로젝트의 공통 발견" (15분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3️⃣ 정리 (15분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 차시 개요 (26차시 — 피드백 반영 &amp; 학습 회고)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#26-2-100" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 수업 흐름 — 26차시 (2시간, 100분 기준)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🎯 수업 흐름 — 26차시 (2시간, 100분 기준)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-10_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1️⃣ 도입 (10분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-1-40" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2️⃣ 전개 — 활동 1: 피드백 반영 및 포트폴리오 수정 (40분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-2-35" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2️⃣ 전개 — 활동 2: 학습 여정 회고문 작성 (35분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-15_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3️⃣ 정리 (15분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="2526">[25~26차시] 프로젝트 발표와 동료 평가<a class="headerlink" href="#2526" title="Permanent link">&para;</a></h1>
+<p><strong>Part 6</strong>: [2권] Part 6. 개인 프로젝트 — 나만의 데이터 분석 포트폴리오</p>
+<hr />
+<h2 id="_1">🎯 이 장에서 배우는 것<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 자신의 분석 과정과 결과를 청중이 이해할 수 있도록 5분 내외로 구조화하여 발표할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 동료의 프로젝트에 대해 구체적이고 건설적인 피드백을 작성하고 전달할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 피드백을 반영하여 최종 포트폴리오를 수정·보완할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 전체 데이터과학 학습 여정을 성찰하고 회고문을 작성할 수 있다</li>
+</ul>
+<hr />
+<h2 id="_2">💡 왜 이걸 배우나요?<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>데이터 분석의 최종 목적은 <strong>분석 결과를 다른 사람에게 전달하여 의사결정에 기여하는 것</strong>입니다. 아무리 뛰어난 분석이라도 상대방이 이해하지 못하면 가치를 잃습니다. 현업 데이터 분석가의 업무 시간 중 상당 부분은 보고서 작성과 발표에 할애됩니다.</p>
+<p>이번 차시는 전체 과정의 <strong>마지막 차시</strong>입니다. 학생들은 자신이 만든 프로젝트를 발표하고, 동료의 프로젝트에 건설적 피드백을 제공하며, 피드백을 반영하여 포트폴리오를 완성합니다. 마지막으로 22차시에 걸친 학습 여정을 돌아보는 회고를 통해, <strong>배운 것을 내면화하고 다음 학습의 방향을 스스로 설정</strong>하는 힘을 기릅니다.</p>
+<blockquote>
+<p>🎓 <strong>교사를 위한 한마디</strong>: 이 차시는 코드 작성보다 <strong>소통·협업·성찰</strong> 역량에 집중하는 시간입니다. 기술적 완성도보다 '분석적 사고 과정'과 '전달력'을 평가의 중심에 놓아주세요.</p>
+</blockquote>
+<hr />
+<h2 id="_3">📚 핵심 개념<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<h3 id="1">개념 1: 발표 구조화 — 데이터 스토리텔링 프레임<a class="headerlink" href="#1" title="Permanent link">&para;</a></h3>
+<p><strong>1. 비유로 시작</strong></p>
+<p>영화 예고편을 생각해 보세요. 2분 안에 배경 설정, 갈등, 클라이맥스, 반전까지 보여주면서 관객이 "저 영화 보고 싶다!"고 느끼게 만듭니다. 데이터 발표도 마찬가지입니다. 제한된 시간 안에 <strong>왜 이 분석을 했는지(동기) → 무엇을 발견했는지(결과) → 그래서 어떤 의미인지(인사이트)</strong>를 명확히 전달해야 합니다.</p>
+<p><strong>2. 정확한 정의</strong></p>
+<p>데이터 스토리텔링 프레임이란, 데이터 분석 결과를 <strong>질문 → 데이터 → 방법 → 결과 → 인사이트 → 한계점</strong>의 6단계로 구조화하여 전달하는 발표 설계 방식입니다.</p>
+<p><strong>3. 예시로 확인</strong></p>
+<div class="mermaid">flowchart LR
+    A["🔍 질문\n무엇이 궁금했나?"] --&gt; B["📊 데이터\n어떤 데이터를 썼나?"]
+    B --&gt; C["🔧 방법\n어떻게 분석했나?"]
+    C --&gt; D["📈 결과\n무엇을 발견했나?"]
+    D --&gt; E["💡 인사이트\n그래서 무슨 의미인가?"]
+    E --&gt; F["⚠️ 한계점\n아쉬운 점과 개선 방향"]</div>
+<p>예를 들어 "서울시 구별 미세먼지 농도와 공원 면적의 관계" 프로젝트라면:</p>
+<ul>
+<li><strong>질문</strong>: "공원이 많은 구는 미세먼지가 적을까?"</li>
+<li><strong>데이터</strong>: 서울 열린데이터광장의 구별 미세먼지·공원면적 데이터</li>
+<li><strong>방법</strong>: 산점도 + 상관분석</li>
+<li><strong>결과</strong>: 상관계수 -0.35, 약한 음의 상관</li>
+<li><strong>인사이트</strong>: 공원만으로 미세먼지를 설명하기 어렵고, 교통량 등 추가 변수 필요</li>
+<li><strong>한계점</strong>: 연평균 데이터만 사용하여 계절별 차이를 반영하지 못함</li>
+</ul>
+<hr />
+<h3 id="2-wwwebi">개념 2: 건설적 피드백 — WWW/EBI 프레임<a class="headerlink" href="#2-wwwebi" title="Permanent link">&para;</a></h3>
+<p><strong>1. 비유로 시작</strong></p>
+<p>요리 경연 프로그램의 심사위원을 떠올려 보세요. "맛있어요" 한마디보다 "소스의 산미가 메인 재료의 풍미를 잘 살렸는데, 플레이팅에서 높이감을 더하면 시각적 임팩트가 커질 것 같습니다"라는 피드백이 요리사의 성장에 훨씬 도움이 됩니다.</p>
+<p><strong>2. 정확한 정의</strong></p>
+<p><strong>WWW(What Went Well)</strong> 는 "잘된 점", <strong>EBI(Even Better If)</strong> 는 "이러면 더 좋겠다"를 의미합니다. 이 두 가지를 한 쌍으로 적는 것이 건설적 피드백의 기본 구조입니다. 칭찬만 해서는 성장이 없고, 비판만 해서는 동기가 꺾입니다.</p>
+<p><strong>3. 예시로 확인</strong></p>
+<ul>
+<li><strong>WWW</strong>: "결측치 처리 과정을 시각화 전·후로 비교한 부분이 분석의 신뢰성을 높여줬습니다"</li>
+<li><strong>EBI</strong>: "시각화에서 축 레이블과 단위를 추가하면 차트만 봐도 내용을 이해할 수 있을 것 같습니다"</li>
+</ul>
+<blockquote>
+<p>❌ 나쁜 피드백 예: "그래프가 좀 별로예요" → 무엇이 별로인지 알 수 없음
+✅ 좋은 피드백 예: "막대그래프 색상이 10개 넘어 구분이 어려운데, 상위 5개만 강조색으로 표시하면 핵심 메시지가 더 잘 전달될 것 같습니다"</p>
+</blockquote>
+<hr />
+<h3 id="3">개념 3: 피드백 반영과 포트폴리오 수정<a class="headerlink" href="#3" title="Permanent link">&para;</a></h3>
+<p><strong>1. 비유로 시작</strong></p>
+<p>소프트웨어 개발에서는 첫 번째 버전(v1.0)을 출시한 뒤 사용자 피드백을 받아 v1.1, v1.2로 업데이트합니다. 프로젝트 포트폴리오도 마찬가지입니다. 발표 후 받은 피드백은 <strong>나의 분석을 v2.0으로 업그레이드할 수 있는 귀중한 자원</strong>입니다.</p>
+<p><strong>2. 정확한 정의</strong></p>
+<p>피드백 반영이란, 동료와 교사로부터 받은 의견을 <strong>분류(수용/보류/거절)</strong> 하고, 수용한 피드백을 실제 코드·시각화·설명에 적용하여 최종 결과물의 품질을 높이는 과정입니다.</p>
+<p><strong>3. 예시로 확인</strong></p>
+<div class="mermaid">flowchart TD
+    A["피드백 수집\n동료평가 + 교사 코멘트"] --&gt; B{"피드백 분류"}
+    B --&gt;|"수용"| C["즉시 반영\n예: 축 레이블 추가"]
+    B --&gt;|"보류"| D["향후 과제로 기록\n예: 머신러닝 적용"]
+    B --&gt;|"정중히 거절"| E["근거 기록\n예: 데이터 제약으로 불가"]
+    C --&gt; F["최종 포트폴리오 v2.0"]
+    D --&gt; F
+    E --&gt; F</div>
+<hr />
+<h3 id="4">개념 4: 학습 여정 회고 — 메타인지 성찰<a class="headerlink" href="#4" title="Permanent link">&para;</a></h3>
+<p><strong>1. 비유로 시작</strong></p>
+<p>등산을 마치고 정상에서 올라온 길을 내려다보면, 걸을 때는 몰랐던 전체 경로의 윤곽이 보입니다. 학습 회고는 <strong>배움의 정상에서 지나온 길을 조망하는 순간</strong>입니다.</p>
+<p><strong>2. 정확한 정의</strong></p>
+<p>학습 여정 회고란, 전체 교육과정에서 <strong>무엇을 배웠는지(지식), 어떻게 배웠는지(과정), 앞으로 무엇을 더 배우고 싶은지(방향)</strong>를 구조화하여 기록하는 메타인지 활동입니다.</p>
+<p><strong>3. 예시로 확인</strong></p>
+<p>회고 글의 구조:</p>
+<ul>
+<li><strong>Before</strong>: "이 과정을 시작하기 전 나는 데이터에 대해 __했다"</li>
+<li><strong>During</strong>: "가장 성장했다고 느낀 순간은 __이다"</li>
+<li><strong>After</strong>: "앞으로 나는 데이터를 활용해 __하고 싶다"</li>
+</ul>
+<hr />
+<h2 id="25">📌 차시 개요 (25차시 — 프로젝트 발표 &amp; 동료 평가)<a class="headerlink" href="#25" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>차시</strong>: 25차시 (전체 26차시 중)</li>
+<li><strong>주제</strong>: 개인 프로젝트 5분 발표 및 동료 피드백</li>
+<li><strong>성취기준</strong>: 데이터 분석 과정과 결과를 구조화하여 발표하고, 동료의 결과물에 건설적 피드백을 제공할 수 있다</li>
+<li><strong>학습목표</strong>: 학생들은 발표 프레임에 따라 5분 발표를 수행하고, WWW/EBI 양식으로 동료 평가를 작성할 수 있다</li>
+<li><strong>4C 역량</strong>: 💬소통 / 🤝협업 / 🧠비판적사고</li>
+<li><strong>준비물</strong></li>
+<li>교사: 타이머, 동료평가 양식(인쇄 또는 디지털), 발표 순서표, 평가 루브릭</li>
+<li>학생: 완성된 Colab 노트북, 발표 준비 자료</li>
+</ul>
+<hr />
+<h2 id="25-2-100">🎯 수업 흐름 — 25차시 (2시간, 100분 기준)<a class="headerlink" href="#25-2-100" title="Permanent link">&para;</a></h2>
+<h3 id="1-10">1️⃣ 도입 (10분)<a class="headerlink" href="#1-10" title="Permanent link">&para;</a></h3>
+<p><strong>목표</strong>: 발표 긴장 해소, 발표 구조와 동료평가 방법 안내</p>
+<p><strong>교사 활동</strong></p>
+<ul>
+<li>"오늘은 여러분의 분석 여정을 공유하는 날입니다. 완벽한 결과가 아니라, <strong>여러분만의 발견과 고민의 과정</strong>이 핵심입니다."</li>
+<li>발표 구조(질문→데이터→방법→결과→인사이트→한계점) 슬라이드 또는 판서로 안내</li>
+<li>WWW/EBI 피드백 양식 배포 및 작성법 시연</li>
+<li>발표 순서 공개 (랜덤 추첨 또는 사전 확정)</li>
+</ul>
+<p><strong>학생 활동</strong></p>
+<ul>
+<li>피드백 양식 확인, 질문 사항 해결</li>
+<li>발표 순서 확인 후 마지막 점검 (2분)</li>
+</ul>
+<p><strong>💬 발문 예시</strong></p>
+<ul>
+<li>"좋은 발표와 좋은 피드백의 공통점은 무엇일까요?"</li>
+<li>"여러분이 청중이라면, 발표에서 가장 듣고 싶은 부분은 무엇인가요?"</li>
+</ul>
+<p><strong>📍 예상 학생 반응</strong></p>
+<ul>
+<li>"결과가 잘 나왔으면 좋겠는데 긴장돼요"</li>
+<li>"다른 친구는 어떤 주제를 했는지 궁금해요"</li>
+</ul>
+<p><strong>⚠️ 유의점</strong></p>
+<ul>
+<li>발표 순서에 대한 불안감을 줄이기 위해, "첫 번째 발표자에게 용기 보너스 점수"를 부여하는 등 가벼운 인센티브를 활용해도 좋습니다</li>
+<li>발표 시간(5분)과 피드백 작성 시간(2분)을 명확히 안내합니다</li>
+</ul>
+<hr />
+<h3 id="2-1-60">2️⃣ 전개 — 활동 1: 프로젝트 발표 (60분)<a class="headerlink" href="#2-1-60" title="Permanent link">&para;</a></h3>
+<p><strong>🎯 활동 목표</strong>: 자신의 분석 과정을 구조화하여 5분 내로 발표하고, 청중으로서 동료 피드백을 작성한다</p>
+<p><strong>4C 연결</strong>: 💬 소통 + 🧠 비판적 사고</p>
+<p><strong>발표 운영 구조</strong> (학생 수에 따라 조정)</p>
+<ul>
+<li>학생 1인당: 발표 5분 + Q&amp;A 1분 + 피드백 작성 2분 = <strong>약 8분</strong></li>
+<li>20명 기준: 8명 × 8분 = 64분 → 교사 재량으로 그룹 나누어 병렬 진행 가능</li>
+</ul>
+<p><strong>📋 발표 순서 (1인당)</strong></p>
+<ol>
+<li><strong>발표자</strong>: Colab 노트북을 화면 공유하며 발표 (5분)</li>
+<li>반드시 포함할 내용: "가장 흥미로웠던 발견"과 "가장 어려웠던 순간"</li>
+<li><strong>청중</strong>: 질문 1개 (1분)</li>
+<li><strong>청중</strong>: WWW/EBI 피드백 양식 작성 (2분)</li>
+</ol>
+<p><strong>💬 핵심 발문 (Q&amp;A 촉진용)</strong></p>
+<ul>
+<li>"발표자에게 가장 궁금한 점 한 가지만 질문해주세요"</li>
+<li>"발표자가 선택한 시각화 방법 외에 다른 방법은 없었을까요?"</li>
+<li>"데이터가 더 있었다면 어떤 추가 분석을 했을 것 같나요?"</li>
+</ul>
+<p><strong>⚠️ 예상 어려움 &amp; 대처</strong></p>
+<ul>
+<li><strong>학생이 5분을 넘기는 경우</strong> → 4분 경과 시 "1분 남았습니다" 신호, 5분에 "감사합니다" 마무리 안내. 사전에 '5분 연습' 과제를 낸 경우 대부분 해결됨</li>
+<li><strong>청중이 질문을 못하는 경우</strong> → 교사가 "저라면 이 부분이 궁금한데요" 식으로 모델링. 사전에 "모든 발표에 최소 1개 질문 또는 피드백을 적어야 한다"는 규칙 안내</li>
+<li><strong>발표 순서를 극도로 꺼리는 학생</strong> → 소규모 그룹(4~5명) 안에서 발표하는 옵션 제공</li>
+<li><strong>기술 문제(Colab 접속 불가)</strong> → 사전에 PDF/이미지 백업 요청, 교사 PC에 노트북 공유 링크 사전 수집</li>
+</ul>
+<p><strong>🌟 우수 학생 심화</strong></p>
+<ul>
+<li>발표 후 "만약 이 분석을 실제 정책 제안에 사용한다면 추가로 필요한 데이터는?" 질문으로 확장 사고 유도</li>
+</ul>
+<p><strong>🆘 어려워하는 학생 지원</strong></p>
+<ul>
+<li>발표 전 1:1로 핵심 메시지 3문장만 정리하도록 도움</li>
+<li>"노트북을 순서대로 위에서 아래로 보여주면서 설명하면 됩니다"라고 안내하여 부담 감소</li>
+</ul>
+<hr />
+<h3 id="2-2-15">2️⃣ 전개 — 활동 2: 전체 토론 "우리 반 프로젝트의 공통 발견" (15분)<a class="headerlink" href="#2-2-15" title="Permanent link">&para;</a></h3>
+<p><strong>🎯 활동 목표</strong>: 개별 프로젝트를 관통하는 공통 패턴과 교훈을 도출한다</p>
+<p><strong>4C 연결</strong>: 🤝 협업 + 🧠 비판적 사고 + 🎨 창의성</p>
+<p><strong>📋 활동 순서</strong></p>
+<ol>
+<li><strong>개인 메모</strong> (2분): "오늘 들은 발표 중 2개 이상의 프로젝트에서 공통으로 느낀 점은?"</li>
+<li><strong>전체 토론</strong> (10분): 교사가 퍼실리테이터 역할</li>
+<li><strong>핵심 정리</strong> (3분): 교사가 칠판/화면에 공통 발견 키워드 정리</li>
+</ol>
+<p><strong>🗣️ 토론 촉진 질문</strong></p>
+<ul>
+<li>"여러 프로젝트에서 공통적으로 어려웠던 단계는 무엇이었나요?"</li>
+<li>"데이터의 한계를 느꼈을 때, 각자 어떻게 대처했나요?"</li>
+<li>"우리 반 프로젝트들을 하나로 묶는 키워드를 정한다면?"</li>
+</ul>
+<p><strong>📍 예상 학생 반응</strong></p>
+<ul>
+<li>"데이터 전처리(결측치)가 가장 시간이 오래 걸렸어요"</li>
+<li>"시각화를 바꾸니까 결론이 달라 보이는 게 신기했어요"</li>
+<li>"처음 세운 가설과 결과가 다른 경우가 많았어요"</li>
+</ul>
+<hr />
+<h3 id="3-15">3️⃣ 정리 (15분)<a class="headerlink" href="#3-15" title="Permanent link">&para;</a></h3>
+<p><strong>📌 핵심 내용 정리</strong></p>
+<ul>
+<li>교사가 학생과 함께 정리: "오늘 발표에서 가장 인상 깊었던 프로젝트와 그 이유를 한 문장으로 말해봅시다"</li>
+<li>동료평가 양식 수거 (디지털의 경우 제출 확인)</li>
+<li>다음 시간(26차시) 안내: "받은 피드백을 반영하여 포트폴리오를 최종 수정하고, 학습 여정 회고문을 작성합니다"</li>
+</ul>
+<p><strong>🤔 성찰 질문</strong></p>
+<ul>
+<li>"발표를 준비하면서 자신의 분석에서 새롭게 발견한 것이 있나요?"</li>
+<li>"동료의 발표를 보며 '나도 해보고 싶다'고 느낀 방법이 있나요?"</li>
+</ul>
+<hr />
+<h2 id="26">📌 차시 개요 (26차시 — 피드백 반영 &amp; 학습 회고)<a class="headerlink" href="#26" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>차시</strong>: 26차시 (최종 차시)</li>
+<li><strong>주제</strong>: 피드백 반영, 포트폴리오 최종 수정, 학습 여정 회고</li>
+<li><strong>성취기준</strong>: 피드백을 분류·반영하여 최종 산출물을 개선하고, 전체 학습 과정을 메타인지적으로 성찰할 수 있다</li>
+<li><strong>학습목표</strong>: 학생들은 동료 피드백을 반영하여 노트북을 수정하고, 학습 여정 회고문을 작성할 수 있다</li>
+<li><strong>4C 역량</strong>: 🧠비판적사고 / 🎨창의성 / 💬소통</li>
+<li><strong>준비물</strong></li>
+<li>교사: 피드백 종합 시트(학생별 피드백 정리), 회고문 양식, 수료증(선택)</li>
+<li>학생: 동료평가 피드백, Colab 노트북</li>
+</ul>
+<hr />
+<h2 id="26-2-100">🎯 수업 흐름 — 26차시 (2시간, 100분 기준)<a class="headerlink" href="#26-2-100" title="Permanent link">&para;</a></h2>
+<h3 id="1-10_1">1️⃣ 도입 (10분)<a class="headerlink" href="#1-10_1" title="Permanent link">&para;</a></h3>
+<p><strong>목표</strong>: 피드백 확인 및 반영 계획 수립</p>
+<p><strong>교사 활동</strong></p>
+<ul>
+<li>각 학생에게 수집된 동료평가 피드백 전달 (인쇄물 또는 디지털)</li>
+<li>교사의 종합 코멘트 함께 전달</li>
+<li>"피드백을 읽고, 오늘 수정할 항목 3가지를 먼저 정해봅시다"</li>
+</ul>
+<p><strong>학생 활동</strong></p>
+<ul>
+<li>피드백 읽기 및 반영 계획 메모</li>
+<li>수용/보류/거절로 분류</li>
+</ul>
+<p><strong>💬 발문 예시</strong></p>
+<ul>
+<li>"받은 피드백 중 가장 도움이 된 것은 무엇인가요?"</li>
+<li>"동의하기 어려운 피드백이 있다면, 그 이유는 무엇인가요?"</li>
+</ul>
+<hr />
+<h3 id="2-1-40">2️⃣ 전개 — 활동 1: 피드백 반영 및 포트폴리오 수정 (40분)<a class="headerlink" href="#2-1-40" title="Permanent link">&para;</a></h3>
+<p><strong>🎯 활동 목표</strong>: 동료 피드백을 코드와 설명에 실제로 반영하여 최종 포트폴리오를 완성한다</p>
+<p><strong>4C 연결</strong>: 🧠 비판적 사고 + 🎨 창의성</p>
+<p><strong>📋 수정 작업 가이드</strong></p>
+<ol>
+<li><strong>피드백 분류</strong> (5분): 수용할 피드백을 우선순위 지정</li>
+<li><strong>코드/시각화 수정</strong> (20분): Colab 노트북에서 직접 수정</li>
+<li><strong>마크다운 설명 보강</strong> (10분): 분석 과정 설명, 인사이트, 한계점 보완</li>
+<li><strong>최종 점검</strong> (5분): 노트북을 위에서 아래로 전체 실행하여 오류 확인</li>
+</ol>
+<p><strong>💬 핵심 발문</strong></p>
+<ul>
+<li>"피드백을 반영한 부분에 '수정 이유'를 마크다운으로 한 줄 적어두면, 나중에 포트폴리오를 볼 때 성장 과정이 보입니다"</li>
+</ul>
+<p><strong>⚠️ 예상 어려움 &amp; 대처</strong></p>
+<ul>
+<li><strong>수정할 양이 너무 많다고 느끼는 학생</strong> → "가장 임팩트가 큰 수정 1~2개만 집중하세요. 나머지는 '향후 개선사항'으로 기록하면 됩니다"</li>
+<li><strong>피드백이 추상적이어서 어떻게 반영할지 모르는 경우</strong> → 교사가 구체적 실행 방안으로 변환해주기. 예: "시각화가 아쉽다" → "x축 레이블을 한글로 바꾸고, 색상을 3가지 이내로 줄여보세요"</li>
+</ul>
+<p><strong>🌟 우수 학생 심화</strong></p>
+<ul>
+<li>GitHub에 최종 노트북을 push하고, README.md 파일을 작성하도록 안내</li>
+<li>"분석 결과를 3줄 요약으로 LinkedIn 포스트 형태로 작성해 보세요"</li>
+</ul>
+<p><strong>🆘 어려워하는 학생 지원</strong></p>
+<ul>
+<li>교사가 직접 해당 학생의 노트북을 함께 보며 1:1 수정 가이드</li>
+<li>코드 수정이 어려우면 마크다운 텍스트 설명 보강에 집중하도록 유도</li>
+</ul>
+<hr />
+<h3 id="2-2-35">2️⃣ 전개 — 활동 2: 학습 여정 회고문 작성 (35분)<a class="headerlink" href="#2-2-35" title="Permanent link">&para;</a></h3>
+<p><strong>🎯 활동 목표</strong>: 전체 22차시의 학습 여정을 돌아보며 메타인지 성찰을 수행한다</p>
+<p><strong>4C 연결</strong>: 🧠 비판적 사고 + 💬 소통 + 🎨 창의성</p>
+<p><strong>📋 활동 순서</strong></p>
+<ol>
+<li><strong>회고 프롬프트 안내</strong> (5분): 교사가 회고문 구조를 설명</li>
+<li><strong>개인 회고 작성</strong> (20분): Colab 노트북 또는 별도 문서에 작성</li>
+<li><strong>짝 공유</strong> (5분): 옆 사람과 회고 핵심 내용 교환</li>
+<li><strong>자발적 전체 공유</strong> (5분): 희망자 2~3명이 한 문장씩 공유</li>
+</ol>
+<p><strong>회고문 작성 가이드 (학생 배포용)</strong></p>
+<blockquote>
+<p>📝 <strong>나의 데이터과학 학습 여정 회고</strong></p>
+<p><strong>1. Before — 시작 전의 나</strong>
+- 이 과정을 시작하기 전, 데이터/코딩에 대한 나의 생각이나 느낌은?
+- 가장 걱정되었던 것은?</p>
+<p><strong>2. During — 학습 과정의 나</strong>
+- 가장 성장했다고 느낀 순간은? (구체적인 차시나 활동)
+- 가장 어려웠던 순간과 그것을 어떻게 극복했는가?
+- 동료와의 협업에서 배운 것은?</p>
+<p><strong>3. After — 지금의 나</strong>
+- 이 과정을 통해 나에 대해 새롭게 알게 된 것은?
+- 데이터과학을 앞으로 어떻게 활용하고 싶은가?
+- 다음에 도전하고 싶은 프로젝트나 기술은?</p>
+<p><strong>4. 한 문장 선언</strong>
+- "나는 데이터를 통해 _____ 하는 사람이다"</p>
+</blockquote>
+<p><strong>🗣️ 공유 촉진 질문</strong></p>
+<ul>
+<li>"회고를 쓰면서 가장 놀랐던 자신의 변화는 무엇인가요?"</li>
+<li>"처음에 쓴 '걱정'이 지금 돌아보면 어떤가요?"</li>
+</ul>
+<hr />
+<h3 id="3-15_1">3️⃣ 정리 (15분)<a class="headerlink" href="#3-15_1" title="Permanent link">&para;</a></h3>
+<p><strong>📌 전체 과정 마무리</strong></p>
+<ul>
+<li>교사가 전체 22차시의 여정을 간단히 요약</li>
+<li>"여러분은 데이터를 수집하고, 정리하고, 시각화하고, 분석하고, 발표하는 <strong>전체 사이클</strong>을 경험했습니다. 이것이 데이터과학입니다."</li>
+</ul>
+<p><strong>🤔 최종 성찰 질문</strong></p>
+<ul>
+<li>"1차시의 나에게 편지를 쓴다면 어떤 말을 해주고 싶나요?"</li>
+<li>"데이터과학</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  맨위로
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.indexes", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\ud074\ub9bd\ubcf4\ub4dc\uc5d0 \ubcf5\uc0ac\ub428", "clipboard.copy": "\ud074\ub9bd\ubcf4\ub4dc\ub85c \ubcf5\uc0ac", "search.result.more.one": "\uc774 \ubb38\uc11c\uc5d0\uc11c 1\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.more.other": "\uc774 \ubb38\uc11c\uc5d0\uc11c #\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.none": "\uac80\uc0c9\uc5b4\uc640 \uc77c\uce58\ud558\ub294 \ubb38\uc11c\uac00 \uc5c6\uc2b5\ub2c8\ub2e4", "search.result.one": "1\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.other": "#\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.placeholder": "\uac80\uc0c9\uc5b4\ub97c \uc785\ub825\ud558\uc138\uc694", "search.result.term.missing": "\ud3ec\ud568\ub418\uc9c0 \uc54a\uc740 \uac80\uc0c9\uc5b4", "select.version": "\ubc84\uc804 \uc120\ud0dd"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+        <script src="../javascripts/title-link.js"></script>
+      
+    
+  </body>
+</html>
